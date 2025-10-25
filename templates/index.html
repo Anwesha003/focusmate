@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusMate</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🐰 FocusMate</h1>
+        <div class="timer">
+            <h2 id="time">25:00</h2>
+            <button id="start">Start Focus</button>
+            <button id="break">Start Break</button>
+            <button id="reset">Reset</button>
+        </div>
+        <div class="points">
+            <h3>Points: <span id="points">{{ points }}</span></h3>
+            <h3>Streak: <span id="streak">{{ streak }}</span> 🔥</h3>
+        </div>
+        <div class="pet">
+            <img id="pet-img" src="{{ url_for('static', filename='assets/' + mood + '.png') }}" alt="pet">
+            <p>Mood: <span id="mood">{{ mood }}</span></p>
+            <button id="feed">Feed Pet 🥕</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

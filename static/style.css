@@ -1,0 +1,52 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    background: #e6f4ea;
+    color: #333;
+    margin-top: 40px;
+}
+
+.container {
+    width: 350px;
+    margin: auto;
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.timer h2 {
+    font-size: 2.5em;
+    margin: 10px 0;
+}
+
+button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #7ed957;
+    color: white;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #68c44b;
+}
+
+.pet img {
+    width: 100px;
+    height: 100px;
+    margin-top: 10px;
+}
+
+.points h3 {
+    margin: 5px 0;
+    font-size: 1.2em;
+}
+
+#streak {
+    color: #ff7a00;
+    font-weight: bold;
+}
