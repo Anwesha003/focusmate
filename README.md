@@ -21,8 +21,3 @@ pip install flask
 python app.py
 
 ---
-
-## Preview
-Here’s how the FocusMate app looks while running:
-
-![App Screenshot](static/screenshot.png)
